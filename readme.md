@@ -17,8 +17,6 @@ analise/
 
 ## 🔍 O que foi abordado neste projeto?
 
-O fluxo de trabalho foi dividido em etapas lógicas de Ciência de Dados, cobrindo desde a ingestão dos dados até a extração de conclusões estratégicas:
-
 ### 1. Coleta e Inspeção Inicial dos Dados
 * **Carregamento da base:** Leitura do arquivo `vendas.csv` utilizando a biblioteca `Pandas`.
 * **Diagnóstico estrutural:** Verificação das dimensões do dataset (linhas e colunas), tipos de dados (`dtypes`) e visualização das primeiras e últimas amostras.
@@ -89,25 +87,6 @@ Certifique-se de ter o **Python** instalado em sua máquina. Recomenda-se o uso 
      ```bash
      python analise.py
      ```
-
----
-
-## 📌 Próximos Passos (Melhorias Futuras)
-
-* [ ] Implementar um dashboard interativo utilizando **Streamlit** ou **Power BI**.
-* [ ] Aplicar modelos de *Machine Learning* para previsão de demanda (séries temporais).
-* [ ] Automatizar a geração de relatórios em PDF/HTML a partir do script `analise.py`.
-
----
-
-## 🤝 Contribuição
-
-Contribuições são sempre bem-vindas! Se você tiver sugestões de novas análises ou melhorias no código:
-1. Faça um *Fork* do projeto.
-2. Crie uma *Branch* para sua modificação (`git checkout -b feature/nova-analise`).
-3. Faça o *Commit* das suas alterações (`git commit -m 'Adiciona nova visualização de dados'`).
-4. Faça o *Push* para a *Branch* (`git push origin feature/nova-analise`).
-5. Abra um *Pull Request*.
 
 ---
 
